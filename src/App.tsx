@@ -1,10 +1,10 @@
-import Password from "./components/Password"
+import Starships from "./components/Starship"
 
 function App() {
 
   return (
     <>
-      <Password/>
+      <Starships/>
     </>
   )
 }
